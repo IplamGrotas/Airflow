@@ -1,3 +1,5 @@
+CREATE SCHEMA IF NOT EXISTS reurb;
+
 CREATE TABLE IF NOT EXISTS reurb.minha_casa_legal (
     id INTEGER PRIMARY KEY,
     logradouro VARCHAR(255),
